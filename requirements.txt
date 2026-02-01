@@ -1,0 +1,24 @@
+# Advanced Reverse Shell C2 Framework - Requirements
+
+# Core Dependencies
+pycryptodome>=3.19.0      # AES encryption
+termcolor>=2.3.0          # Colored terminal output
+
+# Optional Dependencies (for advanced features)
+psutil>=5.9.0             # System information
+pyperclip>=1.8.2          # Clipboard access (optional)
+paramiko>=3.4.0           # SSH capabilities (optional)
+scapy>=2.5.0              # Network scanning (optional)
+requests>=2.31.0          # HTTP requests (optional)
+netifaces>=0.11.0         # Network interfaces (optional)
+
+# Windows-Specific (optional)
+pywin32>=306; platform_system=="Windows"    # Windows API access
+wmi>=1.5.1; platform_system=="Windows"      # WMI access
+pynput>=1.7.6; platform_system=="Windows"   # Keylogger (optional)
+
+# Development Dependencies (optional)
+black>=23.0.0             # Code formatting
+flake8>=6.0.0             # Linting
+mypy>=1.0.0               # Type checking
+pytest>=7.0.0             # Testing

@@ -1,0 +1,77 @@
+# .gitignore for Advanced Reverse Shell C2 Framework
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+c2_server.log
+keylogs.txt
+
+# Sensitive Data
+*.db
+*.sqlite
+*.sqlite3
+credentials.txt
+passwords.txt
+stolen_data/
+
+# Compiled
+*.pyc
+*.pyo
+
+# Test files
+test_client.py
+test_server.py
+*.test
+
+# Downloaded files from targets
+downloads/
+uploads/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Config files with sensitive data
+config.json
+secrets.yaml
